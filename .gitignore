@@ -1,0 +1,33 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build
+target/
+build/
+*.jar
+*.war
+*.nar
+*.ear
+
+# Logs
+logs/
+*.log
+
+# Database
+*.db
+*.sql
+*.h2.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Docker
+docker-data/
