@@ -1,3 +1,27 @@
 spring:
-  application:
-    name: bank-card-system
+  datasource:
+    url: jdbc:mysql://localhost:3307/bankcard_db?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: validate
+      database-platform: org.hibernate.dialect.MySQL5Dialect
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: true
+  liquibase:
+    enabled: true
+    change-log: classpath:db/migration/changelog-master.xml
+
+app:
+  jwt:
+    secret: bank-card-system-secret-key-2024-spring-boot-jwt
+    expiration-ms: 86400000  # 24 часа
+
+logging:
+  level:
+    com.example.bankcards: DEBUG
+    org.springframework.security: INFO
