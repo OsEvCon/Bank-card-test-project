@@ -39,7 +39,7 @@ public class Card {
     private User user;
 
     public enum CardStatus {
-        ACTIVE, BLOCKED, EXPIRED
+        ACTIVE, BLOCKED, EXPIRED, PENDING_BLOCK
     }
 
 }
