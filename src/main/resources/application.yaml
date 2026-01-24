@@ -18,7 +18,7 @@ spring:
 
 app:
   jwt:
-    secret: bank-card-system-secret-key-2024-spring-boot-jwt
+    secret: bank-card-system-secret-key-2026-spring-boot-jwt
     expiration-ms: 86400000  # 24 часа
 
 logging:
