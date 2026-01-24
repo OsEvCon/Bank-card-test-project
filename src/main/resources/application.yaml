@@ -21,6 +21,9 @@ app:
     secret: bank-card-system-secret-key-2026-spring-boot-jwt
     expiration-ms: 86400000  # 24 часа
 
+  encryption:
+    aes-key: "BankCardSystemKy"
+
 logging:
   level:
     com.example.bankcards: DEBUG

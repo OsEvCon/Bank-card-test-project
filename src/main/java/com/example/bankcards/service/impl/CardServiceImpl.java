@@ -8,6 +8,7 @@ import com.example.bankcards.repository.CardRepository;
 import com.example.bankcards.repository.UserRepository;
 import com.example.bankcards.service.CardService;
 import lombok.RequiredArgsConstructor;
+import org.springframework.beans.factory.annotation.Value;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
@@ -23,7 +24,9 @@ public class CardServiceImpl implements CardService {
 
     private final CardRepository cardRepository;
     private final UserRepository userRepository;
-    private static final String AES_KEY = "BankCardSystemKey123"; // В реальности вынести в конфиг
+
+    @Value("${app.encryption.aes-key}")
+    private String AES_KEY;
 
     @Override
     @Transactional

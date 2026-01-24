@@ -99,4 +99,9 @@
             <column name="role" value="USER"/>
         </insert>
     </changeSet>
+
+    <changeSet id="006-modify-card-number-length" author="bankcards">
+        <modifyDataType tableName="cards" columnName="card_number" newDataType="VARCHAR(255)"/>
+    </changeSet>
+
 </databaseChangeLog>
