@@ -71,4 +71,20 @@
             <column name="user_id"/>
         </createIndex>
     </changeSet>
+
+    <changeSet id="004-add-admin-user" author="bankcards">
+        <insert tableName="users">
+            <column name="username" value="admin"/>
+            <column name="password" value="$2a$10$N.zmdr9k7uOCQb376NoUnuTJ8iAt6Z5EHsM8lE9lOBslKdC3pQwFq"/> <!-- password: admin123 -->
+            <column name="email" value="admin@bank.com"/>
+        </insert>
+        <insert tableName="user_roles">
+            <column name="user_id" valueComputed="(SELECT id FROM users WHERE username='admin')"/>
+            <column name="role" value="ADMIN"/>
+        </insert>
+        <insert tableName="user_roles">
+            <column name="user_id" valueComputed="(SELECT id FROM users WHERE username='admin')"/>
+            <column name="role" value="USER"/>
+        </insert>
+    </changeSet>
 </databaseChangeLog>
