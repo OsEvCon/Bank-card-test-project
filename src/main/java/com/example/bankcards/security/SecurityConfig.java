@@ -52,7 +52,7 @@ public class SecurityConfig {
                 .authorizeHttpRequests(auth -> auth
                         // Public endpoints
                         .requestMatchers("/api/auth/**").permitAll()
-                        .requestMatchers("/swagger-ui/**", "/v3/api-docs/**").permitAll()
+                        .requestMatchers("/swagger-ui/**", "/v3/api-docs*/**", "/api-docs*/**").permitAll()
                         .requestMatchers("/api/transfers/**").hasAnyRole("USER", "ADMIN")
 
                         // Admin only

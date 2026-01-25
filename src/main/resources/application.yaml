@@ -28,3 +28,13 @@ logging:
   level:
     com.example.bankcards: DEBUG
     org.springframework.security: INFO
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui/index.html
+    operations-sorter: method
+    tags-sorter: alpha
+  show-actuator: false
+
