@@ -38,6 +38,14 @@ public class Card {
     @JoinColumn(name = "user_id", nullable = false)
     private User user;
 
+    @PrePersist
+    @PreUpdate
+    public void checkExpiry() {
+        if (expiryDate != null && expiryDate.isBefore(LocalDate.now())) {
+            this.status = CardStatus.EXPIRED;
+        }
+    }
+
     public enum CardStatus {
         ACTIVE, BLOCKED, EXPIRED, PENDING_BLOCK
     }

@@ -31,4 +31,6 @@ public interface CardRepository extends JpaRepository<Card, Long> {
                                @Param("status") CardStatus status,
                                @Param("ownerName") String ownerName,
                                Pageable pageable);
+
+    List<Card> findByStatus(CardStatus status);
 }
