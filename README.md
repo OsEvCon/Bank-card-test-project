@@ -1,4 +1,4 @@
-markdown
+
 # 🏦 Bank Card Management System
 
 Backend-приложение для управления банковскими картами на Spring Boot.
