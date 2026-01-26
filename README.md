@@ -33,8 +33,8 @@ Backend-приложение для управления банковскими 
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/ваш-username/bank-card-system.git
-cd bank-card-system
+git clone https://github.com/OsEvCon/Bank-card-test-project.git
+cd Bank-card-test-project
 ```
 
 ### 2. Запуск базы данных (Docker)
